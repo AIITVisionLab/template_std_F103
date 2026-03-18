@@ -1,4 +1,4 @@
-﻿# 快速开始
+# 快速开始
 
 [返回 README](../README.md) | [工程结构](project-structure.md) | [启用 FreeRTOS](freertos.md)
 
