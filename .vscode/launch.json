@@ -1,0 +1,21 @@
+{
+    "configurations": [
+        {
+            "name": "Debug with OpenOCD",
+            "type": "cortex-debug",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "executable": "${workspaceFolder}/build/template.elf",
+            "device": "STM32F103C8T6",
+            "servertype": "openocd",
+            "configFiles": [
+                "interface/cmsis-dap.cfg",
+                "target/stm32f1x.cfg"
+            ],
+            "interface": "swd",
+            "runToEntryPoint": "main",
+            "svdFile": "${workspaceFolder}/mcu/Libraries/CMSIS/STM32F103xx.svd",
+            "showDevDebugOutput": "none"
+        }
+    ]
+}

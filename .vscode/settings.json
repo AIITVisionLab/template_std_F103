@@ -1,0 +1,35 @@
+{
+    "files.encoding": "utf8",
+    "files.autoGuessEncoding": false,
+    "editor.fontSize": 20,
+    "editor.fontFamily": "Consolas, 'Courier New', monospace",
+    "editor.fontLigatures": true,
+    "editor.formatOnSave": true,
+    "clangd.arguments": [
+        "--header-insertion=never",
+        "--background-index",
+        "--clang-tidy",
+        "--completion-style=detailed"
+    ],
+    "cmake.configureOnOpen": false,
+    "cmake.buildDirectory": "${workspaceFolder}/build",
+    "cmake.sourceDirectory": "${workspaceFolder}/project",
+    "cmake.generator": "Ninja",
+    "cmake.configureArgs": [
+        "-DCMAKE_SYSTEM_NAME=Generic",
+        "-DCMAKE_TOOLCHAIN_FILE=${workspaceFolder}/project/arm-gnu-none-eabi.cmake"
+    ],
+    "files.associations": {
+        "*.c": "c",
+        "stdint.h": "c",
+        "stm32f10x.h": "c",
+        "stm32f10x_conf.h": "c",
+        "stm32f10x_it.h": "c",
+        "bsp_led.h": "c",
+        "bsp_usart.h": "c",
+        "core_delay.h": "c",
+        "stdio.h": "c",
+        "string.h": "c"
+    },
+    "cortex-debug.variableUseNaturalFormat": false
+}

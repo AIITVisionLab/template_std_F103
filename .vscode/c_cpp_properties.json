@@ -1,0 +1,38 @@
+{
+    "env": {
+        "moduleRecursiveIncludes": [
+            "${workspaceFolder}/mcu/app/**",
+            "${workspaceFolder}/mcu/bsp/**",
+            "${workspaceFolder}/mcu/middleware/**",
+            "${workspaceFolder}/mcu/libx/**"
+        ]
+    },
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/mcu/Libraries/CMSIS",
+                "${workspaceFolder}/mcu/Libraries/STM32F10x_StdPeriph_Driver",
+                "${workspaceFolder}/mcu/user",
+                "D:/STM32CubeCLT_1.18.0/GNU-tools-for-STM32/lib/gcc/arm-none-eabi/13.3.1/include",
+                "D:/STM32CubeCLT_1.18.0/GNU-tools-for-STM32/lib/gcc/arm-none-eabi/13.3.1/include-fixed",
+                "D:/STM32CubeCLT_1.18.0/GNU-tools-for-STM32/arm-none-eabi/include"
+            ],
+            "recursiveIncludes": {
+                "reduce": "always",
+                "priority": "beforeSystemIncludes",
+                "order": "breadthFirst"
+            },
+            "defines": [
+                "USE_STDPERIPH_DRIVER",
+                "STM32F10X_MD",
+                "HSE_VALUE=8000000"
+            ],
+            "compilerPath": "D:/STM32CubeCLT_1.18.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc.exe",
+            "cStandard": "c17",
+            "cppStandard": "gnu++17",
+            "intelliSenseMode": "gcc-arm"
+        }
+    ],
+    "version": 4
+}
